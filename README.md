@@ -34,44 +34,70 @@ Hi, I'm **Arpit Raj** — a **B.Tech AIML student** who likes turning ideas into
 
 ## `~/` selected work
 
+A selection of projects exploring AI memory, developer productivity, student tools, and practical problem-solving.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [Final Birthday Surprise](https://github.com/awakenedarpit/Final-Birthday-Surprise)
+### [Synapse](https://github.com/awakenedarpit/Synapse)
 
-An interactive birthday microsite with animated story slides, personalized wishes, memories, music, gifts, letters, and a final celebration.
+A graph-backed memory workspace for AI conversations. Stores useful context as connected entities, retrieves relevant memories for context-aware responses, and provides a visual graph explorer.
 
-`Creative web experience` · `Vanilla HTML/CSS/JavaScript` · `Responsive`
+[Live Demo](https://synapse.awakenedarpit.xyz/)
+
+`Next.js` · `TypeScript` · `FalkorDB` · `AI provider fallback`
 
 </td>
 <td width="50%" valign="top">
 
-### [COSMOS](https://github.com/awakenedarpit/COSMOS)
+### [CareerSync](https://github.com/awakenedarpit/CareerSync)
 
-An experimental project space for exploring ideas, interfaces, and technical direction.
+An agentic placement-intelligence platform concept connecting student skill evidence, readiness insights, skill-gap guidance, and institutional placement workflows.
 
-`Exploration` · `Experiments`
+`React` · `TypeScript` · `PostgreSQL` · `Multi-agent architecture`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [VOX](https://github.com/awakenedarpit/VOX)
+### [IntelKit](https://github.com/awakenedarpit/IntelKit)
 
-A project focused on voice-driven ideas and interaction experiments.
+A Telegram-based content-intelligence project focused on turning Instagram links and shared media into concise, structured knowledge. The repository currently contains its backend and bot foundation.
 
-`Interaction` · `Voice`
+`Python` · `FastAPI` · `Telegram Bot API`
 
 </td>
 <td width="50%" valign="top">
 
-### [Quantum Flow](https://github.com/awakenedarpit/Quantum-Flow)
+### [CareBridge](https://github.com/awakenedarpit/carebridge1)
 
-An experiment-driven repository for building, learning, and testing new concepts.
+A safety-first emergency healthcare navigation PWA that structures voice or text incident reports and helps users find trusted emergency resources with clear next-step actions.
 
-`Learning` · `Prototyping`
+`React` · `Vite` · `Express` · `MySQL` · `PWA`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [LifeDesk](https://github.com/awakenedarpit/LifeDesk)
+
+A student command center for organizing tasks, academic deadlines, hackathon milestones, calendar events, and personal money tracking in one workspace.
+
+[Live Demo](https://lifedesk.awakenedarpit.xyz/)
+
+`React` · `TypeScript` · `Supabase` · `PWA`
+
+</td>
+<td width="50%" valign="top">
+
+### [EduDrishti](https://github.com/awakenedarpit/EduDrishti)
+
+An adaptive learning platform for students and teachers, beginning with Class 10 Mathematics and diagnostic assessments, with a backend-driven assessment and reporting workflow.
+
+`React` · `TypeScript` · `Supabase` · `PostgreSQL`
 
 </td>
 </tr>
