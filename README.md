@@ -29,7 +29,7 @@ Hi, I'm **Arpit Raj** — a **B.Tech AIML student** who likes turning ideas into
 ## `~/` toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css,git,github,vscode&perline=9" alt="Python, C++, C, JavaScript, HTML, CSS, Git, GitHub, and VS Code">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,html,css,git,github,vscode&perline=9" alt="Python, C++, C, HTML, CSS, Git, GitHub, and VS Code">
 </p>
 
 ## `~/` selected work
