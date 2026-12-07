@@ -71,17 +71,6 @@ A Telegram-based content-intelligence project focused on turning Instagram links
 </td>
 <td width="50%" valign="top">
 
-### [CareBridge](https://github.com/awakenedarpit/carebridge1)
-
-A safety-first emergency healthcare navigation PWA that structures voice or text incident reports and helps users find trusted emergency resources with clear next-step actions.
-
-`React` · `Vite` · `Express` · `MySQL` · `PWA`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [LifeDesk](https://github.com/awakenedarpit/LifeDesk)
 
 A student command center for organizing tasks, academic deadlines, hackathon milestones, calendar events, and personal money tracking in one workspace.
@@ -91,13 +80,20 @@ A student command center for organizing tasks, academic deadlines, hackathon mil
 `React` · `TypeScript` · `Supabase` · `PWA`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [EduDrishti](https://github.com/awakenedarpit/EduDrishti)
 
+<sub>🚧 **UNDER DEVELOPMENT**</sub>
+
 An adaptive learning platform for students and teachers, beginning with Class 10 Mathematics and diagnostic assessments, with a backend-driven assessment and reporting workflow.
 
 `React` · `TypeScript` · `Supabase` · `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
